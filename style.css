@@ -4,7 +4,7 @@
 }
 
 body {
-    background: url("https://lh3.googleusercontent.com/drive-storage/AJQWtBPydX5KitGDnHwT6XzX7YGlGp0vbano4ZHOorJ_TE10CZAGO9Q8hKhdBM7kE9GmKRt7Ap9XkiYjMnwWEFgzquYUL30W_H95qV-1yQtJWT8rjb8=w1345-h633");
+    background-color: black;
     background-size: cover;
     background-position: center;
     display: flex;
@@ -173,4 +173,5 @@ body {
     100% {
         transform: rotate(360deg);
     }
+
 }
